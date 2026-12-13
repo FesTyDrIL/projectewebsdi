@@ -1,0 +1,226 @@
+/* ==========================================================================
+   FULL D'ESTILS PRINCIPAL - EL RINCÓN DEL CAFÉ
+   Aplica selectors bàsics (etiqueta, classe, ID, descendents) i Responsive
+   ========================================================================== */
+
+/* 1. SELECTORS D'ETIQUETA I RESET BÀSIC */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #faf6f0; /* Fons crema suau */
+    color: #3b2a1e; /* Marró fosc per a una lectura còmoda */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: #4a3525;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #8d493a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 2. CAPÇALERA I MENÚ DE NAVEGACIÓ (Selectors d'etiqueta, ID i descendents) */
+header {
+    background-color: #f7c59f; /* Taronja càlid del prototip */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #6f4e37;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* 3. CONTENIDOR PRINCIPAL (<main>) */
+main {
+    flex: 1;
+    max-width: 1000px;
+    width: 92%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+/* 5. PÀGINA DE MENÚ / CARTA (Llistes ordenades i subllistes) */
+.carta {
+    background-color: #fdfbf7;
+    border-left: 4px solid #6f4e37;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 0 6px 6px 0;
+}
+
+.productos {
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.productos > li {
+    margin-bottom: 10px;
+}
+
+/* Subllista desordenada per a variacions */
+.variaciones {
+    list-style-type: circle;
+    margin-left: 25px;
+    margin-top: 5px;
+    color: #5c4332;
+}
+
+/* 6. PÀGINA D'HORARI (Taula amb colspan i rowspan) */
+.tabla {
+    overflow-x: auto;
+    margin: 20px auto;
+    max-width: 750px;
+}
+
+.horario {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fdfbf7;
+    text-align: center;
+}
+
+.horario th,
+.horario td {
+    border: 1px solid #d4c4b5;
+    padding: 12px 15px;
+}
+
+.horario .titulo {
+    background-color: #6f4e37;
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.horario thead {
+    background-color: #f7c59f;
+    color: #4a3525;
+}
+
+.horario .cerrado {
+    background-color: #f2e8df;
+    font-weight: bold;
+    color: #8d493a;
+}
+
+/* 7. PÀGINA DE CONTACTE (Formulari i LOPD) */
+.contacto {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #fdfbf7;
+    border: 1px solid #d4c4b5;
+    border-radius: 8px;
+}
+
+.campo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 10px;
+    border: 1px solid #bcaaa4;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+    width: 100%;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #6f4e37;
+}
+
+.lopd {
+    margin: 20px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+.enviar {
+    background-color: #6f4e37;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+.enviar:hover {
+    background-color: #543b29;
+}
+
+/* 8. PEU DE PÀGINA (Footer) I AVÍS DE GALETES (Cookies) */
+footer {
+    background-color: #f7c59f;
+    text-align: center;
+    padding: 18px;
+    border-top: 2px solid #6f4e37;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* 9. DISSENY RESPONSIVE (Adaptació a pantalles mòbils <= 768px) */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+    img {
+        width: 80vw;
+    }
+    video {
+        width: 80vw;
+    }
+
+    main {
+        padding: 15px;
+        margin: 15px auto;
+    }
+}

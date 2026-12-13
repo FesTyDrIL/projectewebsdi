@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>El rincón del café</h1>
+        <a href="./index.html">Inicio</a>
+        <a href="./menu.html">Menu</a>
+        <a href="./horarios.html">Horarios</a>
+        <a href="./contactanos.html">Contactanos</a>
+    </header>
+    <main>
+        <section class="formulario">
+            <h2>Contacta con nosotros o reserva una mesa</h2>
+            <p>Tienes alguna duda sobre alergenos o quieres una reserva? Llena el formulario y te responderemos lo antes posible.</p>
+            <!--Inici del formulari de contacte-->
+            <form class="contacto">
+                <!--Camp de text per al nom-->
+                <div class="campo">       
+                    <label>Nombre completo</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex: Sergio Dragos Ilie" required>
+                </div>
+
+                <!--Camp d'email-->
+                <div class="campo">
+                    <label>Corro electronico</label>
+                    <input type="email" id="correu" name="correu" placeholder="sergio@exemple.cat" required>
+                </div>
+
+                <!--Desplegable per al motiu-->
+                <div class="campo">
+                <label>Motivo de la consulta</label>
+                    <select id="motiu" name="motiu" required>
+                        <option value="" disabled selected>Escoje una opción</option>
+                        <option value="reserva">Reserva de mesa</option>
+                        <option value="alergens">Consulta sobre alergenos</option>
+                        <option value="altres">Otras consultas</option>
+                    </select>
+                </div>
+
+                <!-- Àrea de text per al missatge -->
+                <div class="campo">    
+                    <label>Tu mensaje</label>
+                    <textarea id="missatge" name="missatge" rows="5" placeholder="Escribe aqui tu consulta o el dia y la hora de la reserva..." required></textarea>
+                </div>
+
+                <!--Checkbox obligatori per complir amb la LOPD / RGPD-->
+                <div class="lopd">
+                    <input type="checkbox" required>
+                    <label>He leido y acepto la <a href="#" target="blank">política de privacidad</a></label>
+                </div>
+
+                <!--Botó d'enviament-->
+                <button type="submit" class="enviar">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 El rincón del café. Todos los derechos reservados.</p>
+        <p><a href="#">Politica de privacidad</a> | <a href="#">Aviso de cookies</a></p>
+    </footer>
+</body>
+</html>
